@@ -14,4 +14,4 @@ O projeto inclui CSS e manipulação de campos através do JS.
 Acesse https://carol-campopiano.github.io/IMC/
 
 ## Licença
-A licença deste software é **MIt**
+A licença deste software é **MIT**
